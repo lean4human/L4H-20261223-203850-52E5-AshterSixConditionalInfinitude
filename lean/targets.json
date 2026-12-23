@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "c03ab047e668f98c7950988fff9d37667befb2c27c5516f1a555ffd78d493ac3",
-      "source": {
-        "revision": "7911045251a7459e1b140266bd1410912a1e14fd",
-        "path": "README.md",
-        "sha256": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a",
-        "authors": [
-          "Ali Ashter"
-        ],
-        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through eight, both infinitude conclusions conditional on the conjecture.",
-        "prior_credit": "Ali Ashter gives the implication and a density argument in A397526. The two sets are described in A005384 and A023212. The argument assumes the full representation conjecture."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nAssume $a(n)>0$ for every positive integer $n$. Then there are infinitely many primes $p$ for which $2p+1$ is prime, and there are infinitely many primes $q$ for which $4q+1$ is prime.",
@@ -35,7 +23,43 @@
           "title": "以 Ashter 表示猜想为前提的两类素数无穷性结论",
           "value": "在表示假设下，两类素数都必须是无限集。原文使用了素数的自然密度为零这一事实。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "This is a single implication with a conjunction in the conclusion. The two quantified bounds are independent. There is no claim that either conclusion is known unconditionally.",
+        "correspondence": {
+          "conclusion": "Each of the two prime sets is unbounded in the natural numbers.",
+          "correspondence": "For a fixed prime q no greater than the sum, the only possible p is the sum minus q. The equation requires the full sum. The two primality tests are assigned to the first and second prime respectively. The reversed pair must pass its own tests. Existence of a pair is equivalent to a positive count. This is a single implication with a conjunction in the conclusion. The two quantified bounds are independent. There is no claim that either conclusion is known unconditionally.",
+          "definitions": "The hypothesis concerns all positive multiples of six. For each of the two sets, infinitude means that its members exceed any prescribed bound.",
+          "hypotheses": "Every positive index admits an ordered pair passing both tests.",
+          "reviewer": "site-review-lgqYMboDaN9eMbk7iQcvwtepqXsMzq-nueHCiGULZBA",
+          "scope": "This is a single implication with a conjunction in the conclusion. The two quantified bounds are independent. There is no claim that either conclusion is known unconditionally.",
+          "source_statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nAssume $a(n)>0$ for every positive integer $n$. Then there are infinitely many primes $p$ for which $2p+1$ is prime, and there are infinitely many primes $q$ for which $4q+1$ is prime."
+        },
+        "dependencies": "Natural primes, addition, unboundedness and the density zero fact for the written argument. The conjecture appears only as the premise of the implication.",
+        "domains": "The hypothesis concerns all positive multiples of six. For each of the two sets, infinitude means that its members exceed any prescribed bound.",
+        "evidence": {
+          "audit_sha256": "9a384ffbae8d81600bb304b6067955fb44f317faea094d228660aeab83971426",
+          "owner_pull_request": 1,
+          "proposal_sha256": "914ef0624aa9bb49ab67010f2fe77af753631eecc6614e7a6a6b61cbc1202134"
+        },
+        "nonvacuity": "Both sets contain three and the premise works at index one. The universal premise itself is the open conjecture, so its truth is not presumed as a separate result.",
+        "preparer": "site-publication-7911045251a7459e1b140266bd1410912a1e14fd",
+        "reviewer": "site-review-lgqYMboDaN9eMbk7iQcvwtepqXsMzq-nueHCiGULZBA",
+        "source_sha256": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a",
+        "target_digest": "c03ab047e668f98c7950988fff9d37667befb2c27c5516f1a555ffd78d493ac3"
+      },
+      "source": {
+        "authors": [
+          "Ali Ashter"
+        ],
+        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through eight, both infinitude conclusions conditional on the conjecture.",
+        "path": "README.md",
+        "prior_credit": "Ali Ashter gives the implication and a density argument in A397526. The two sets are described in A005384 and A023212. The argument assumes the full representation conjecture.",
+        "revision": "7911045251a7459e1b140266bd1410912a1e14fd",
+        "sha256": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a"
+      },
+      "state": "ready",
+      "target_digest": "c03ab047e668f98c7950988fff9d37667befb2c27c5516f1a555ffd78d493ac3"
     }
   }
 }
