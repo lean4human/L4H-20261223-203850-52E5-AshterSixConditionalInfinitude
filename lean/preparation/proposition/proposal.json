@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "p and q are primes",
+      "id": "pair",
+      "lean_fragment": "p.Prime ∧ q.Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "6*n as p + q",
+      "id": "sum",
+      "lean_fragment": "p + q = 6 * n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2*p+1 and 4*q+1 are also prime",
+      "id": "additional",
+      "lean_fragment": "(2 * p + 1).Prime ∧ (4 * q + 1).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0 for all n > 0",
+      "id": "premise",
+      "lean_fragment": "(∀ n : ℕ, 0 < n → ∃ p q : ℕ, ashterSixPair n p q) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many Sophie Germain primes",
+      "id": "sophie",
+      "lean_fragment": "∀ B : ℕ, ∃ p : ℕ, B < p ∧ p.Prime ∧ (2 * p + 1).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many primes q with 4*q+1 prime",
+      "id": "second",
+      "lean_fragment": "∀ B : ℕ, ∃ q : ℕ, B < q ∧ q.Prime ∧ (4 * q + 1).Prime",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-7911045251a7459e1b140266bd1410912a1e14fd",
+  "reading": {
+    "en": {
+      "contribution": "Under the representation hypothesis, neither set can be finite. The source uses the zero density of primes.",
+      "credit": "Ali Ashter gives the implication and a density argument in A397526. The two sets are described in A005384 and A023212. The argument assumes the full representation conjecture.",
+      "motivation": "Could a finite collection of primes in one role suffice if the other role had infinitely many choices?",
+      "statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nAssume $a(n)>0$ for every positive integer $n$. Then there are infinitely many primes $p$ for which $2p+1$ is prime, and there are infinitely many primes $q$ for which $4q+1$ is prime.",
+      "title": "Two infinitude results conditional on Ashter’s representation conjecture"
+    },
+    "zh": {
+      "contribution": "在表示假设下，两类素数都必须是无限集。原文使用了素数的自然密度为零这一事实。",
+      "credit": "Ali Ashter 在 A397526 中给出了这个推论及密度论证。两个素数集合分别见 A005384 和 A023212。原文的论证以表示猜想对全部正整数成立为前提。",
+      "motivation": "如果一个位置有无穷多种选择，另一个位置能否仅用有限多个素数就覆盖所有的和？",
+      "statement": "对正整数 $n$，记 $a(n)$ 为有序素数对 $(p,q)$ 的个数，要求 $2p+1$ 和 $4q+1$ 均为素数，且满足\n$$p+q=6n.$$\n两个加数各有自己的条件，允许相等。\n\n假设对每个正整数 $n$ 都有 $a(n)>0$。那么使 $2p+1$ 为素数的素数 $p$ 有无穷多个，使 $4q+1$ 为素数的素数 $q$ 也有无穷多个。",
+      "title": "以 Ashter 表示猜想为前提的两类素数无穷性结论"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-203850-52E5-AshterSixConditionalInfinitude",
+  "review_scope": {
+    "boundary_cases": "This is a single implication with a conjunction in the conclusion. The two quantified bounds are independent. There is no claim that either conclusion is known unconditionally.",
+    "correspondence": {
+      "conclusion": "Each of the two prime sets is unbounded in the natural numbers.",
+      "correspondence": "For a fixed prime q no greater than the sum, the only possible p is the sum minus q. The equation requires the full sum. The two primality tests are assigned to the first and second prime respectively. The reversed pair must pass its own tests. Existence of a pair is equivalent to a positive count. This is a single implication with a conjunction in the conclusion. The two quantified bounds are independent. There is no claim that either conclusion is known unconditionally.",
+      "definitions": "The hypothesis concerns all positive multiples of six. For each of the two sets, infinitude means that its members exceed any prescribed bound.",
+      "hypotheses": "Every positive index admits an ordered pair passing both tests.",
+      "reviewer": "site-review-lgqYMboDaN9eMbk7iQcvwtepqXsMzq-nueHCiGULZBA",
+      "scope": "This is a single implication with a conjunction in the conclusion. The two quantified bounds are independent. There is no claim that either conclusion is known unconditionally.",
+      "source_statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nAssume $a(n)>0$ for every positive integer $n$. Then there are infinitely many primes $p$ for which $2p+1$ is prime, and there are infinitely many primes $q$ for which $4q+1$ is prime."
+    },
+    "dependencies": "Natural primes, addition, unboundedness and the density zero fact for the written argument. The conjecture appears only as the premise of the implication.",
+    "domains": "The hypothesis concerns all positive multiples of six. For each of the two sets, infinitude means that its members exceed any prescribed bound.",
+    "nonvacuity": "Both sets contain three and the premise works at index one. The universal premise itself is the open conjecture, so its truth is not presumed as a separate result.",
+    "preparer": "site-publication-7911045251a7459e1b140266bd1410912a1e14fd",
+    "reviewer": "site-review-lgqYMboDaN9eMbk7iQcvwtepqXsMzq-nueHCiGULZBA",
+    "source_sha256": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a",
+    "target_digest": "c03ab047e668f98c7950988fff9d37667befb2c27c5516f1a555ffd78d493ac3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ali Ashter"
+    ],
+    "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through eight, both infinitude conclusions conditional on the conjecture.",
+    "path": "README.md",
+    "prior_credit": "Ali Ashter gives the implication and a density argument in A397526. The two sets are described in A005384 and A023212. The argument assumes the full representation conjecture.",
+    "revision": "7911045251a7459e1b140266bd1410912a1e14fd",
+    "sha256": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a"
+  },
+  "source_digest": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a",
+  "sources": {
+    "README.md": {
+      "sha256": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef ashterSixPair (n p q : ℕ) : Prop :=\n  p.Prime ∧ q.Prime ∧ (2 * p + 1).Prime ∧ (4 * q + 1).Prime ∧ p + q = 6 * n\n\ndef wishpool_target_prop : Prop :=\n  (∀ n : ℕ, 0 < n → ∃ p q : ℕ, ashterSixPair n p q) →\n  (∀ B : ℕ, ∃ p : ℕ, B < p ∧ p.Prime ∧ (2 * p + 1).Prime) ∧\n  (∀ B : ℕ, ∃ q : ℕ, B < q ∧ q.Prime ∧ (4 * q + 1).Prime)\n",
+    "state": "preparing",
+    "target_digest": "c03ab047e668f98c7950988fff9d37667befb2c27c5516f1a555ffd78d493ac3"
+  },
+  "target_id": "proposition"
+}

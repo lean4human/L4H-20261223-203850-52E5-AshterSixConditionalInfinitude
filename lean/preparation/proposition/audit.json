@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero and one are excluded by primality; both summands equal three is permitted at the first positive index.",
+      "clause": "pair",
+      "conclusion": "Every represented pair satisfies both primality tests and the assigned sum equality in the other conjuncts.",
+      "definitions": "Nat.Prime is the ordinary positive-integer primality predicate; ashterSixPair uses it on each coordinate.",
+      "dependencies": "Mathlib.Data.Nat.Prime.Defs supplies primality on naturals; the assigned file typechecks.",
+      "hypotheses": "Both p and q are required to be prime in the representation; no distinctness assumption occurs in the source.",
+      "nonvacuity": "At index one the pair the pair with coordinates three and three satisfies all four primality tests with sum six.",
+      "quantifiers": "Natural numbers p and q vary independently as the first and second summands.",
+      "scope_and_credit": "Line five of the fixed A397526 entry by Ali Ashter specifies the two primes and no order symmetry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For index one the total is six and both summands equal three; index zero is excluded by each positive-index target.",
+      "clause": "sum",
+      "conclusion": "The equality the sum of the two primes equals six times the index fixes exactly the total rather than an approximate or merely divisible sum.",
+      "definitions": "The right side six times the index is the positive multiple of six in the source, measured in natural numbers.",
+      "dependencies": "The natural-number addition, multiplication and equality are available in the pinned Lean environment.",
+      "hypotheses": "No additional bound on either summand is needed, since positive primes summing to six times the index force the individual bounds.",
+      "nonvacuity": "For index three the checked pairs (5,13) and (11,7) both have total eighteen.",
+      "quantifiers": "For each natural index n the sum condition is checked for the selected ordered p and q.",
+      "scope_and_credit": "Line five of Ashter revision twenty uses precisely six times the index as the ordered sum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Swapping p and q need not preserve the additional prime conditions, and equality of p and q is allowed.",
+      "clause": "additional",
+      "conclusion": "The two conjuncts require the exact images from the source, with their roles preserved.",
+      "definitions": "The first image is twice the first prime plus one and the second is four times the second prime plus one; both use ordinary natural arithmetic.",
+      "dependencies": "The imported Nat.Prime predicate is applied separately to each computed natural number.",
+      "hypotheses": "Primality of both images is required in addition to primality of their original summands.",
+      "nonvacuity": "At eighteen the pairs (11,7) and (5,13) give (23,29) and (11,53), respectively.",
+      "quantifiers": "The separate tests apply to the chosen first prime p and second prime q for each index.",
+      "scope_and_credit": "Ashter line five supplies both tests; the example values on line eleven independently match.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A finite verified interval cannot substitute for the premise; index zero is explicitly absent.",
+      "clause": "premise",
+      "conclusion": "The conclusion needs only the implication, and no unconditional claim of either prime class being infinite is asserted.",
+      "definitions": "By the same count-to-existence equivalence the universal representation property is exactly the positivity conjecture.",
+      "dependencies": "The proposition uses the same natural pair predicate and ordinary implication with explicit quantification.",
+      "hypotheses": "Its entire strength is conditional: all positive multiples must admit a pair with all four prime tests.",
+      "nonvacuity": "The checked pairs at 1 and 3 are example instances, while the universal hypothesis remains open.",
+      "quantifiers": "The premise ranges over every positive n before the implication to the two unboundedness conclusions.",
+      "scope_and_credit": "Line eight makes the implication conditional on line seven; Ashter gives the density-zero argument.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bound bound zero does not suffice for infinitude; the target quantifies over all natural bounds.",
+      "clause": "sophie",
+      "conclusion": "For finite first class S, all positive multiples of six would belong to the finite union of translates of the primes by members of S, which has density zero, impossible.",
+      "definitions": "An unbounded set of natural numbers is infinite and every infinite subset of naturals is unbounded.",
+      "dependencies": "The statement uses natural primality and unboundedness; the proof can use density zero of primes as cited in the source.",
+      "hypotheses": "Assume all positive multiples have valid representations; if the first class were bounded, it would be finite.",
+      "nonvacuity": "The first class contains 3 and 5, but the asserted arbitrary-bound witnesses require the full premise.",
+      "quantifiers": "For each natural bound B there exists a prime p greater than B satisfying twice the first prime plus one prime.",
+      "scope_and_credit": "Line eight records the conditional Sophie Germain conclusion; A005384 supplies the exact first prime class.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The second conclusion retains its own arbitrary bound, independent of the bound for the first class.",
+      "clause": "second",
+      "conclusion": "Those translates have density zero, whereas the positive multiples of six have density one-sixth, a contradiction.",
+      "definitions": "This is unboundedness of the second prime class, equivalent to its infinitude in the naturals.",
+      "dependencies": "The exact second predicate uses Nat.Prime and natural multiplication by four then addition of one.",
+      "hypotheses": "If the second class were bounded it would be finite; every multiple of six would then lie in finitely many translates of the primes.",
+      "nonvacuity": "The first examples include second prime three and second prime seven, with images 13 and 29; these are instances rather than an infinitude proof.",
+      "quantifiers": "For each natural bound B, the witness q must exceed B and have both q and four times the second prime plus one prime.",
+      "scope_and_credit": "Line eight states the second infinitude conclusion and cites A023212, whose line five gives the same prime class.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "914ef0624aa9bb49ab67010f2fe77af753631eecc6614e7a6a6b61cbc1202134",
+  "repository": "lean4human/L4H-20261223-203850-52E5-AshterSixConditionalInfinitude",
+  "reviewer_operation": "site-review-lgqYMboDaN9eMbk7iQcvwtepqXsMzq-nueHCiGULZBA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines five through eight give the exact hypothesis and two conclusions. The two families are unbounded precisely when infinite. If either family were finite, finitely many translates of the primes would have density zero and could not contain all positive multiples of six. Both implications and arbitrary-bound quantifiers are retained.",
+  "source_digest": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a",
+  "target_id": "proposition"
+}
