@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-203850-52E5-AshterSixConditionalInfinitude",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c03ab047e668f98c7950988fff9d37667befb2c27c5516f1a555ffd78d493ac3",
+      "source": {
+        "revision": "7911045251a7459e1b140266bd1410912a1e14fd",
+        "path": "README.md",
+        "sha256": "95e9a72ffecba8f615d115e43699ce32a85a91e7272a36597a1c3eaa1b5caa6a",
+        "authors": [
+          "Ali Ashter"
+        ],
+        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five through eight, both infinitude conclusions conditional on the conjecture.",
+        "prior_credit": "Ali Ashter gives the implication and a density argument in A397526. The two sets are described in A005384 and A023212. The argument assumes the full representation conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$ let $a(n)$ count the ordered pairs of primes $(p,q)$ such that\n$$p+q=6n,\\qquad 2p+1\\ \\text{and}\\ 4q+1\\ \\text{are prime}.$$\nThe roles of the summands are fixed. They may be equal.\n\nAssume $a(n)>0$ for every positive integer $n$. Then there are infinitely many primes $p$ for which $2p+1$ is prime, and there are infinitely many primes $q$ for which $4q+1$ is prime.",
+          "title": "Two infinitude results conditional on Ashter’s representation conjecture",
+          "value": "Under the representation hypothesis, neither set can be finite. The source uses the zero density of primes."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，记 $a(n)$ 为有序素数对 $(p,q)$ 的个数，要求 $2p+1$ 和 $4q+1$ 均为素数，且满足\n$$p+q=6n.$$\n两个加数各有自己的条件，允许相等。\n\n假设对每个正整数 $n$ 都有 $a(n)>0$。那么使 $2p+1$ 为素数的素数 $p$ 有无穷多个，使 $4q+1$ 为素数的素数 $q$ 也有无穷多个。",
+          "title": "以 Ashter 表示猜想为前提的两类素数无穷性结论",
+          "value": "在表示假设下，两类素数都必须是无限集。原文使用了素数的自然密度为零这一事实。"
+        }
+      }
+    }
+  }
 }
